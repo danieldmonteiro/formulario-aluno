@@ -1,6 +1,6 @@
 # Frontend da AVA1 da disciplina Desenvolvimento Backend
 
-##Matrículas de aluno para cursos on-line
+## Matrículas de aluno para cursos on-line
 
 Imagine que uma empresa de serviços educacionais está lançando uma plataforma para alunos realizarem matrículas em cursos on-line. O sistema deve permitir que os usuários vejam uma lista de cursos disponíveis, selecionem um deles e realizem a matrícula informando seus dados pessoais. Para isso, será necessário criar uma interface responsiva e acessível, além de um servidor que receba e armazene essas informações.
 
